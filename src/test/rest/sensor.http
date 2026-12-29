@@ -1,0 +1,27 @@
+@URL=http://localhost:8081/sensor
+
+
+### CREATE
+POST {{URL}}
+Authorization:Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJBUEkgYXV0aGVudGljYXRpb24iLCJ1c2VySWQiOiIxIiwidXNlcm5hbWUiOiJhbmFAZ21haWwuY29tIiwiaWF0IjoxNzE3MjczMTc2LCJleHAiOjE3MTczMDkxNzYsImlzcyI6IlVURlBSIn0.unHNljFN6e5Q6A2W6NtlCyLY3wemG34l3IJAzYo25eo
+Content-Type: application/json
+
+{
+    "nome": "HUDUHAUS",
+    "tipo": "eaff",
+    "idDispositivo": 1
+}
+
+
+
+### GET ALL
+GET {{URL}}
+Authorization:Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJBUEkgYXV0aGVudGljYXRpb24iLCJ1c2VySWQiOiIxIiwidXNlcm5hbWUiOiJhbmEiLCJpYXQiOjE3MTcyODI5NTgsImV4cCI6MTcxNzMxODk1OCwiaXNzIjoiVVRGUFIifQ.8onisqeA7Kb5-tcRE2H3R7LDfreHBR2SfhrLfxKD2j0
+
+
+### GET BY ID
+GET {{URL}}
+Authorization:Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJBUEkgYXV0aGVudGljYXRpb24iLCJ1c2VySWQiOiIxIiwidXNlcm5hbWUiOiJhbmEiLCJpYXQiOjE3MTcxOTg0ODYsImV4cCI6MTcxNzIzNDQ4NiwiaXNzIjoiVVRGUFIifQ.Yt7Nl_2jCRN8_nJJTBYmqvdbQnJ8EppP29mzC8H5s8A
+### DELETE
+DELETE {{URL}}/2
+Authorization:Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJBUEkgYXV0aGVudGljYXRpb24iLCJ1c2VySWQiOiIxIiwidXNlcm5hbWUiOiJhbmEiLCJpYXQiOjE3MTcxOTg0ODYsImV4cCI6MTcxNzIzNDQ4NiwiaXNzIjoiVVRGUFIifQ.Yt7Nl_2jCRN8_nJJTBYmqvdbQnJ8EppP29mzC8H5s8A
